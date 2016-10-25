@@ -1,4 +1,4 @@
 **[EN]**
 
 - [[Home]]
-- [[AdMarkIntroduce.md]]
+- [[AdMarkIntroduce]]
