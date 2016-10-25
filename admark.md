@@ -12,3 +12,5 @@
   加上角标之后的Ｕ盟广告以及adsense广告如下图所示:
   ![角标示例](https://github.com/uc-union/union-ads-js-sdk-demo/wiki/res/imgs/admark-sample.png)。
 
+  > **注意**：上图中的adsense广告，角标在最坐标的空白部分，这是由于我们无法确定adsense的广告中图片的位置，只能放在其广告的最左边。
+
